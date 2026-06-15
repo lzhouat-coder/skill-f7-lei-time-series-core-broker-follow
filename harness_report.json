@@ -1,0 +1,49 @@
+{
+  "factor_id": "F7_TS",
+  "status": "PASS",
+  "rows": 3761,
+  "underlyings": 67,
+  "symbols": 139,
+  "checks": [
+    {
+      "name": "production parquet exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "development panel exists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required fields",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "primary key unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "score range",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "signal enum",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "factor id",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "dynamic broker metadata",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}
